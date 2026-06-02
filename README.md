@@ -1,7 +1,7 @@
 ### Hi there 👋
 
 <!--
-**Omar-jabra/omar-jabra** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**moha-cali/moha cali** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
